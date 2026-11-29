@@ -5,7 +5,7 @@
 	},
 	"devDependencies": {
 		"json5": "2.2.3",
-		"renovate": "44.2.1"
+		"renovate": "45.0.2"
 	},
 	"engines": {
 		"node": "26"
